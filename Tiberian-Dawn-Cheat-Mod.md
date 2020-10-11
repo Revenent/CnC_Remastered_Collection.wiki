@@ -1,5 +1,3 @@
-# Tiberian Dawn Cheat Mod
-
 _[[Additional documentation for the beta version|Tiberian Dawn Cheat Mod (BETA)]]_
 
 Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=2236325862
