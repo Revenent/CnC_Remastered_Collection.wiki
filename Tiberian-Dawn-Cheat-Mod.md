@@ -1,5 +1,9 @@
 # Tiberian Dawn Cheat Mod
 
+_[[Additional documentation for the beta version|Tiberian Dawn Cheat Mod (BETA)]]_
+
+Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=2236325862
+
 **This mod provides the following functionality:**
 
 1. No damage mode (CTRL+ALT+N)
@@ -60,7 +64,6 @@ Registry overrides: For users that cannot or do not want to use the keyboard met
 
 This key will be created after running the mod at least once.
 
-The mod can be found on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=2236325862
 
 Based on work done by:
 - Terra_Ex - https://steamcommunity.com/sharedfiles/filedetails/?id=2124470373
