@@ -238,8 +238,8 @@ For example, the `KeyToggleNoDamage` key binding setting has the following as th
 
 > `4E 00 06 00` &nbsp;&nbsp; `00 00 00 00` &nbsp;&nbsp; `01 00 00 00` &nbsp;&nbsp; `00 00 00 00` &nbsp;&nbsp; `02 04 00 00`
 
-Decoding the first 4 values, the key binding is for the `N` key, with a modifier of Ctrl+Alt.
+Decoding the first 4 values, the key binding is for the `N` key, with a modifier of `Ctrl+Alt`.
 
-To change the key binding to Alt+Shift+D, change the registry value to the following:
+To change the key binding to `Alt+Shift+D`, change the registry value to the following:
 
 > `44 00 05 00` &nbsp;&nbsp; `00 00 00 00` &nbsp;&nbsp; `01 00 00 00` &nbsp;&nbsp; `00 00 00 00` &nbsp;&nbsp; `02 04 00 00`
