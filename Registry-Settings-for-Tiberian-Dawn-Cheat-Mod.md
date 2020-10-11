@@ -6,6 +6,10 @@ The mod reads from the following registry location:
 
     HKEY_CURRENT_USER\SOFTWARE\Electronic Arts\Command & Conquer Remastered Collection\Mod\2236325862
 
+For the beta release the location is:
+
+    HKEY_CURRENT_USER\SOFTWARE\Electronic Arts\Command & Conquer Remastered Collection\Mod\2254499142
+
 If the key does not exist, the mod will create the key along with the default values for each settings.
 
 ### Available settings
