@@ -1,4 +1,4 @@
-Command & Conquer™ Remastered Collection Cheat Mod
+# Command & Conquer™ Remastered Collection Cheat Mod
 
-Currently available for:
+**Currently available for:**
 * [[Tiberian Dawn|Tiberian Dawn Cheat Mod]]
