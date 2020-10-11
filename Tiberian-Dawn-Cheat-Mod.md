@@ -59,11 +59,9 @@ This may be useful when new functionality is added to the mod.
 
 ### Registry overrides
 
-For users that cannot or do not want to use the keyboard method, the following registry key has values that can be used to provide overrides for the settings:
+For users that cannot or do not want to use the keyboard method, the mod reads from the registry to get default values.
 
-    HKEY_CURRENT_USER\SOFTWARE\Electronic Arts\Command & Conquer Remastered Collection\Mod\2236325862
-
-This key will be created after running the mod at least once.
+The settings for the registry key and values are described [[here|Registry Settings for Tiberian Dawn Cheat Mod]].
 
 
 ### Based on work done by:
