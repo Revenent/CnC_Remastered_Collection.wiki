@@ -2,7 +2,7 @@ _[[Additional documentation for the beta version|Tiberian Dawn Cheat Mod (BETA)]
 
 Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=2236325862
 
-**This mod provides the following functionality:**
+### This mod provides the following functionality:
 
 1. No damage mode (CTRL+ALT+N)
    * Turns off damage to player units
@@ -56,14 +56,17 @@ Finally, CTRL+ALT+/ will show the currently available cheats and their associate
 
 This may be useful when new functionality is added to the mod.
 
-Registry overrides: For users that cannot or do not want to use the keyboard method, the following registry key has values that can be used to provide overrides for the settings:
+
+### Registry overrides
+
+For users that cannot or do not want to use the keyboard method, the following registry key has values that can be used to provide overrides for the settings:
 
     HKEY_CURRENT_USER\SOFTWARE\Electronic Arts\Command & Conquer Remastered Collection\Mod\2236325862
 
 This key will be created after running the mod at least once.
 
 
-Based on work done by:
+### Based on work done by:
 - Terra_Ex - https://steamcommunity.com/sharedfiles/filedetails/?id=2124470373
 - HC|Brainzzz - https://steamcommunity.com/sharedfiles/filedetails/?id=2122827579
 - Afevis Solmunko - https://steamcommunity.com/sharedfiles/filedetails/?id=2123463940
