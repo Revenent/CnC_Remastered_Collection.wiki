@@ -24,76 +24,76 @@ If the key does not exist, the mod will create the key along with the default va
     </tr>
   </thead>
   <tr>
-    <td valign="top">EnableKeyboardHook</td>
+    <td valign="top"><code>EnableKeyboardHook</code</td>
     <td valign="top">Enables or disables the keyboard hook functionality</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top">0 - disabled<br/><em>1 - enabled (default)<em></td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><code>0</code> - disabled<br/><em><code>1</code> - enabled (default)<em></td>
   </tr>
   <tr>
-    <td valign="top">EnableNoDamage</td>
+    <td valign="top"><code>EnableNoDamage</code></td>
     <td valign="top">Enables or disables the no-damage mode</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top"><em>0 - disabled (default)</em><br/>1 - enabled</td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><em><code>0</code> - disabled (default)</em><br/><code>1</code> - enabled</td>
   </tr>
   <tr>
-    <td valign="top">EnableUnlockBuildOptions</td>
+    <td valign="top"><code>EnableUnlockBuildOptions</code></td>
     <td valign="top">Controls the default state of the unlock build option</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top"><em>0 - normal (default)</em><br/>1 - unlocked</td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><em><code>0</code> - normal (default)</em><br/><code>1</code> - unlocked</td>
   </tr>
   <tr>
-    <td valign="top">EnableInstantBuild</td>
+    <td valign="top"><code>EnableInstantBuild</code></td>
     <td valign="top">Enables or disables the instant build mode</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top"><em>0 - disabled (default)</em><br/>1 - enabled</td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><em><code>0</code> - disabled (default)</em><br/><code>1</code> - enabled</td>
   </tr>
   <tr>
-    <td valign="top">EnableInstantSuperweapons</td>
+    <td valign="top"><code>EnableInstantSuperweapons</code></td>
     <td valign="top">Enables or disables the instant superweapon timer mode</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top"><em>0 - disabled (default)</em><br/>1 - enabled</td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><em><code>0</code> - disabled (default)</em><br/><code>1</code> - enabled</td>
   </tr>
   <tr>
-    <td valign="top">EnableDismissShroud</td>
+    <td valign="top"><code>EnableDismissShroud</code></td>
     <td valign="top">Enables or disables the dismiss shroud mode</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top"><em>0 - disabled (default)</em><br/>1 - enabled</td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><em><code>0</code> - disabled (default)</em><br/><code>1</code> - enabled</td>
   </tr>
   <tr>
-    <td valign="top">EnableUnlimitedAmmo</td>
+    <td valign="top"><code>EnableUnlimitedAmmo</code></td>
     <td valign="top">Enables or disables the unlimited ammo mode for aircrafts</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top"><em>0 - disabled (default)</em><br/>1 - enabled</td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top"><em><code>0</code> - disabled (default)</em><br/><code>1</code> - enabled</td>
   </tr>
   <tr>
-    <td valign="top">HarvesterBoost</td>
+    <td valign="top"><code>HarvesterBoost</code></td>
     <td valign="top">Controls the harvester load boost percentage</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top">Range: 10 - 150 (100% - 1500%)<br/><em>Default: 100 (1000%)</em></td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top">Range: <code>10</code> - <code>150</code> (100% - 1500%)<br/><em>Default: <code>100</code> (1000%)</em></td>
   </tr>
   <tr>
-    <td valign="top">MovementBoost</td>
+    <td valign="top"><code>MovementBoost</code></td>
     <td valign="top">Controls the unit movement rate modifier percentage</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top">Range: 5 - 50 (50% - 500%)<br/><em>Default: 10 (100%)</em></td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top">Range: <code>5</code> - <code>50</code> (50% - 500%)<br/><em>Default: <code>10</code> (100%)</em></td>
   </tr>
   <tr>
-    <td valign="top">TiberiumGrowthMultiplier</td>
+    <td valign="top"><code>TiberiumGrowthMultiplier</code></td>
     <td valign="top">Controls the Tiberium growth rate factor</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top">Range: 1 - 50 (1x - 50x)<br/><em>Default: 1 (1x)</em></td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top">Range: <code>1</code> - <code>50</code> (1x - 50x)<br/><em>Default: <code>1</code> (1x)</em></td>
   </tr>
   <tr>
-    <td valign="top">InitialCreditBoost</td>
+    <td valign="top"><code>InitialCreditBoost</code></td>
     <td valign="top">Provides a one-time increase of credits at the beginning of each game</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top">Range: 0 - 500000<br/><em>Default: 0</em></td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top">Range: <code>0</code> - <code>500000</code><br/><em>Default: <code>0</code></em></td>
   </tr>
   <tr>
-    <td valign="top">InitialPowerBoost</td>
+    <td valign="top"><code>InitialPowerBoost</code></td>
     <td valign="top">Provides a one-time increase of power at the beginning of each game</td>
-    <td valign="top">REG_DWORD</td>
-    <td valign="top">Range: 0 - 50000<br/><em>Default: 0</em></td>
+    <td valign="top"><code>REG_DWORD</code></td>
+    <td valign="top">Range: <code>0</code> - <code>50000</code><br/><em>Default: <code>0</code></em></td>
   </tr>
 </table>
 
@@ -109,99 +109,99 @@ If the key does not exist, the mod will create the key along with the default va
     </tr>
   </thead>
   <tr>
-    <td valign="top">KeyHelp</td>
+    <td valign="top"><code>KeyHelp</code></td>
     <td valign="top">Key binding for showing the help message</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyToggleNoDamage</td>
+    <td valign="top"><code>KeyToggleNoDamage</code></td>
     <td valign="top">Key binding for toggling no-damage mode</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyToggleUnlockBuildOptions</td>
+    <td valign="top"><code>KeyToggleUnlockBuildOptions</code></td>
     <td valign="top">Key binding for unlocking build options</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyToggleInstantBuild</td>
+    <td valign="top"><code>KeyToggleInstantBuild</code></td>
     <td valign="top">Key binding for toggling instant build mode</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyToggleInstantSuperweapons</td>
+    <td valign="top"><code>KeyToggleInstantSuperweapons</code></td>
     <td valign="top">Key binding for toggling instant superweapon timer mode</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyToggleDismissShroud</td>
+    <td valign="top"><code>KeyToggleDismissShroud</code></td>
     <td valign="top">Key binding for toggling dismiss shroud mode</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyToggleUnlimitedAmmo</td>
+    <td valign="top"><code>KeyToggleUnlimitedAmmo</code></td>
     <td valign="top">Key binding for toggling unlimited ammo mode for aircrafts</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyCreditBoost</td>
+    <td valign="top"><code>KeyCreditBoost</code></td>
     <td valign="top">Key binding for boosting available credits</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyPowerBoost</td>
+    <td valign="top"><code>KeyPowerBoost</code></td>
     <td valign="top">Key binding for boosting available power</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyIncreaseMovementBoost</td>
+    <td valign="top"><code>KeyIncreaseMovementBoost</code></td>
     <td valign="top">Key binding for increasing the movement rate of units</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyDecreaseMovementBoost</td>
+    <td valign="top"><code>KeyDecreaseMovementBoost</code></td>
     <td valign="top">Key binding for decreasing the movement rate of units</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyIncreaseTiberiumGrowth</td>
+    <td valign="top"><code>KeyIncreaseTiberiumGrowth</code></td>
     <td valign="top">Key binding for increasing the growth factor of Tiberium</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyDecreaseTiberiumGrowth</td>
+    <td valign="top"><code>KeyDecreaseTiberiumGrowth</code></td>
     <td valign="top">Key binding for decreasing the growth factor of Tiberium</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyIncreaseHarvesterBoost</td>
+    <td valign="top"><code>KeyIncreaseHarvesterBoost</code></td>
     <td valign="top">Key binding for increasing the total load of each harvester</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeyDecreaseHarvesterBoost</td>
+    <td valign="top"><code>KeyDecreaseHarvesterBoost</code></td>
     <td valign="top">Key binding for decreasing the total load of each harvester</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
   <tr>
-    <td valign="top">KeySaveSettings</td>
+    <td valign="top"><code>KeySaveSettings</code></td>
     <td valign="top">Key binding for saving the current settings to the registry</td>
-    <td valign="top">REG_BINARY</td>
+    <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
 </table>
@@ -210,33 +210,33 @@ If the key does not exist, the mod will create the key along with the default va
 
 Each key binding setting consists of a binary field of 20 bytes/values, which as follows:
 
-|Field                 |Size   |
-|----------------------|-------|
-|Primary key           |4 bytes|
-|Is chorded            |4 bytes|
-|Maximum number of keys|4 bytes|
-|End key               |4 bytes|
-|Reserved              |4 bytes|
+|Field                   |Size   |
+|------------------------|-------|
+|`Primary key`           |4 bytes|
+|`Is chorded`            |4 bytes|
+|`Maximum number of keys`|4 bytes|
+|`End key`               |4 bytes|
+|`Reserved`              |4 bytes|
 
 For all current key bindings, the maximum number of keys is always 1 and is chorded and end key will always be 0.
 
 To modify the key binding, change the first 4 bytes of the field as follows
 
-> \<virtual key\> 00 \<modifier\> 00
+> `<virtual key>` `00` `<modifier>` `00`
 
 Appropriate values for virtual key field can be found in the [Microsoft input documentation](https://docs.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes).
 
 The modifier is as follows:
-|Modifier      |Value|
-|--------------|-----|
-|None          |00   |
-|Shift         |01   |
-|Ctrl          |02   |
-|Ctrl+Shift    |03   |
-|Alt           |04   |
-|Alt+Shift     |05   |
-|Ctrl+Alt      |06   |
-|Ctrl+Alt+Shift|07   |
+|Modifier        |Value|
+|----------------|-----|
+|`None`          |00   |
+|`Shift`         |01   |
+|`Ctrl`          |02   |
+|`Ctrl+Shift`    |03   |
+|`Alt`           |04   |
+|`Alt+Shift`     |05   |
+|`Ctrl+Alt`      |06   |
+|`Ctrl+Alt+Shift`|07   |
 
 For example, the `KeyToggleNoDamage` key binding setting has the following as the default:
 
