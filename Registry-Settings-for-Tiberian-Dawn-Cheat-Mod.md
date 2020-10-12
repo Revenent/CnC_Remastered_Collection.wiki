@@ -204,6 +204,24 @@ If the key does not exist, the mod will create the key along with the default va
     <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
+  <tr>
+    <td valign="top"><code>KeySpawnInfantry</code></td>
+    <td valign="top">Key binding for spawning infantry</td>
+    <td valign="top"><code>REG_BINARY</code></td>
+    <td valign="top"><em>See below</em></td>
+  </tr>
+  <tr>
+    <td valign="top"><code>KeySpawnVehicle</code></td>
+    <td valign="top">Key binding for spawning vehicles</td>
+    <td valign="top"><code>REG_BINARY</code></td>
+    <td valign="top"><em>See below</em></td>
+  </tr>
+  <tr>
+    <td valign="top"><code>KeySpawnAircraft</code></td>
+    <td valign="top">Key binding for spawning aircrafts</td>
+    <td valign="top"><code>REG_BINARY</code></td>
+    <td valign="top"><em>See below</em></td>
+  </tr>
 </table>
 
 ### Key binding settings
@@ -218,7 +236,11 @@ Each key binding setting consists of a binary field of 20 bytes/values, which as
 |`End key`               |4 bytes|
 |`Reserved`              |4 bytes|
 
-For all current key bindings, the maximum number of keys is always 1 and is chorded and end key will always be 0.
+For all toggle, increase or decrease type keys, the maximum number of keys is always 1 and is chorded and end key will always be 0.
+
+For spawn type keys, the maximum number of keys is 3, is chorded will be 1, and end keys will always be 0.
+
+Do not modify any of the values other than primary key, or it may cause the mod to break.
 
 To modify the key binding, change the first 4 bytes of the field as follows
 
