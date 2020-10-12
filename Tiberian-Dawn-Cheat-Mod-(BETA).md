@@ -8,6 +8,7 @@ The following are the additional features and known issues for the beta version.
 
 * New keyboard hook code which attaches just to the game process rather using a low-level keyboard hook that gathers global keyboard input.
 * Registry entries for keyboard shortcuts
+* Unit spawning for infantry, vehicles and aircraft.
 
 ### Known issues:
 
