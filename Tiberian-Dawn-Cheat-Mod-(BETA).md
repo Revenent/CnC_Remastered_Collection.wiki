@@ -10,9 +10,31 @@ The following are the additional features and known issues for the beta version.
 * Registry entries for keyboard shortcuts
 * Unit spawning for infantry, vehicles and aircraft.
     * `Alt+Shift+I`, `Alt+Shift+V` and `Alt+Shift+A`, respectively, along with a two digit code 01 - 99.
-    * Infantry types: Mini-gunner (`01`), Grenadier (`02`), Rocket infantry (`03`), Flame warrior (`04`), Chem warrior (`05`), Engineer (`06`), Commando (`07`)
-    * Vehicle types: Mammoth tank (`01`), Medium tank (`02`), Light tank (`03`), Stealth tank (`04`), Flame tank (`05`), APC (`06`), MLRS (`07`), Humvee (`08`), Buggy (`09`), Harvester (`10`), Artillery (`11`), SSM (`12`), MCV (`13`), Recon bike (`14`)
-    * Aircraft types: Transport (`01`), Attack Helicopter (`02`), Orca (`03`)
+
+#### Unit types
+
+|Code|Infantry         |Vehicles         |Aircraft            |
+|----|-----------------|-----------------|--------------------|
+|`01`|Minigunner       |Mammoth Tank     |Transport Helicopter|
+|`02`|Grenadier        |Medium Tank      |Attack Helicopter   |
+|`03`|Bazooka          |Light Tank       |Orca                |
+|`04`|Flamethrower     |Stealth Tank     |                    |
+|`05`|Chem-warrior     |Flame Tank       |                    |
+|`06`|Engineer         |Visceroid        |                    |
+|`07`|Commando         |APC              |                    |
+|`08`|Civilian (Joe)   |Rocket Launcher  |                    |
+|`09`|Civilian (Bill)  |Light Scout      |                    |
+|`10`|Civilian (Shelly)|Nod Buggy        |                    |
+|`11`|Civilian (Maria) |Harvester        |                    |
+|`12`|Civilian (Eydie) |Artillery        |                    |
+|`13`|Civilian (Dave)  |SSM Launcher     |                    |
+|`14`|Civilian (Phil)  |Mobile HQ        |                    |
+|`15`|Civilian (Dwight)|MCV              |                    |
+|`16`|Civilian (Erik)  |Recon Bike       |                    |
+|`17`|Nikoomba         |Triceratops      |                    |
+|`18`|Dr. Moebius      |Tyrannosaurus Rex|                    |
+|`19`|Agent Delphi     |Velociraptor     |                    |
+|`20`|Dr. Chan         |Stegosaurus      |                    |
 
 ### Known issues:
 
