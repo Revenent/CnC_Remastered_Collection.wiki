@@ -108,7 +108,7 @@ Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=22363
     </ul></td>
   </tr>
   <tr>
-    <td valign="top"><code>CTRL+ALT+M</code></td>
+    <td valign="top"><code>CTRL+ALT+O</code></td>
     <td valign="top">Boost power</td>
     <td valign="top"><ul>
       <li>Increase power for the player by 200.</li>
