@@ -10,6 +10,7 @@ The following are the additional features and known issues for the beta version.
 * Registry entries for keyboard shortcuts
 * Unit spawning for infantry, vehicles and aircraft.
     * `Alt+Shift+I`, `Alt+Shift+V` and `Alt+Shift+A`, respectively, along with a two digit code 01 - 99.
+    * See the [[below section|Tiberian Dawn Cheat Mod (BETA)#Unit types]] for the available units and the associated code.
 * Capturing of selected units and buildings.
     * `Alt+Shift+C` `<team>`, where `<team>` is a number from `1` - `6`, indicating which team captures the selected units or building.
     * If an invalid number is pressed, then it defaults to the player's team.
