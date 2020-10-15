@@ -222,7 +222,12 @@ If the key does not exist, the mod will create the key along with the default va
     <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
   </tr>
-</table>
+  <tr>
+    <td valign="top"><code>KeyCapture</code></td>
+    <td valign="top">Key binding for capturing units and buildings</td>
+    <td valign="top"><code>REG_BINARY</code></td>
+    <td valign="top"><em>See below</em></td>
+  </tr></table>
 
 ### Key binding settings
 
