@@ -10,6 +10,10 @@ The following are the additional features and known issues for the beta version.
 * Registry entries for keyboard shortcuts
 * Unit spawning for infantry, vehicles and aircraft.
     * `Alt+Shift+I`, `Alt+Shift+V` and `Alt+Shift+A`, respectively, along with a two digit code 01 - 99.
+* Capturing of selected units and buildings.
+    * `Alt+Shift+C` `<team>`, where `<team>` is a number from `1` - `6`, indicating which team captures the selected units or building.
+    * If an invalid number is pressed, then it defaults to the player's team.
+    * **Note**: Pressing `Alt+Shift+C` twice is a quick way do a capture for the player's team.
 
 #### Unit types
 
