@@ -7,7 +7,7 @@ Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=22363
 <table>
   <thead>
     <tr>
-      <th>Key</th>
+      <th>Default key binding</th>
       <th>Action</th>
       <th>Description</th>
     </tr>
@@ -45,7 +45,7 @@ Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=22363
     </ul></td>
   </tr>
   <tr>
-    <td valign="top"><code>CTRL+ALT+I</code></td>
+    <td valign="top"><code>CTRL+ALT+P</code></td>
     <td valign="top">Toggles instant charging of superweapons</td>
     <td valign="top">When enabled: <ul>
       <li>Reduce countdown timers for all superweapons to zero.</li>
@@ -99,7 +99,7 @@ Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=22363
     </ul></td>
   </tr>
   <tr>
-    <td valign="top"><code>CTRL+ALT+M</code></td>
+    <td valign="top"><code>CTRL+ALT+Y</code></td>
     <td valign="top">Boost credits</td>
     <td valign="top"><ul>
       <li>Increase credits owned by the player by 10,000.</li>
@@ -115,7 +115,103 @@ Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=22363
       <li>When boosting, power will cap at 50,000, but will allow further increase through normal means.</li>
     </ul></td>
   </tr>
+  <tr>
+    <td valign="top"><code>ALT+SHIFT+I</code></td>
+    <td valign="top">Spawn infantry</td>
+    <td valign="top">Can be used in the following way:<ul>
+      <li><code>ALT+SHIFT+I</code> <code>&lt;0-9&gt;</code> <code>&lt;0-9&gt;</code></li>
+      <ul style="margin-left:1em">
+        <li>Create a unit of the specified type - see below for codes</li>
+      </ul>
+      <li><code>ALT+SHIFT+I</code> <code>ALT+SHIFT+I</code></li>
+      <ul style="margin-left:1em">
+        <li>Create the same type as the last successfully created unit</li>
+      </ul>
+    </ul></td>
+  </tr>
+  <tr>
+    <td valign="top"><code>ALT+SHIFT+V</code></td>
+    <td valign="top">Spawn vehicle</td>
+    <td valign="top">Can be used in the following way:<ul>
+      <li><code>ALT+SHIFT+V</code> <code>&lt;0-9&gt;</code> <code>&lt;0-9&gt;</code></li>
+      <ul style="margin-left:1em">
+        <li>Create a unit of the specified type - see below for codes</li>
+      </ul>
+      <li><code>ALT+SHIFT+V</code> <code>ALT+SHIFT+V</code></li>
+      <ul style="margin-left:1em">
+        <li>Create the same type as the last successfully created unit</li>
+      </ul>
+    </ul></td>
+  </tr>
+  <tr>
+    <td valign="top"><code>ALT+SHIFT+A</code></td>
+    <td valign="top">Spawn aircraft</td>
+    <td valign="top">Can be used in the following way:<ul>
+      <li><code>ALT+SHIFT+A</code> <code>&lt;0-9&gt;</code> <code>&lt;0-9&gt;</code></li>
+      <ul style="margin-left:1em">
+        <li>Create a unit of the specified type - see below for codes</li>
+      </ul>
+      <li><code>ALT+SHIFT+A</code> <code>ALT+SHIFT+A</code></li>
+      <ul style="margin-left:1em">
+        <li>Create the same type as the last successfully created unit</li>
+      </ul>
+    </ul></td>
+  </tr>
+  <tr>
+    <td valign="top"><code>ALT+SHIFT+C</code></td>
+    <td valign="top">Capture selected units and buildings</td>
+    <td valign="top">Can be used in the following way:<ul>
+      <li><code>ALT+SHIFT+C</code> <code>&lt;1-6&gt;</code></li>
+      <ul style="margin-left:1em">
+        <li>Capture the selected units or building for the specified team</li>
+      </ul>
+      <li><code>ALT+SHIFT+C</code> <code>ALT+SHIFT+C</code></li>
+      <ul style="margin-left:1em">
+        <li>Capture the selected units or building for the player's team</li>
+      </ul>
+    </ul></td>
+  </tr>
+  <tr>
+    <td valign="top"><code>CTRL+ALT+S</code></td>
+    <td valign="top">Save the current mod settings to the registry</td>
+    <td valign="top">Saves the current state of the mod, including any key binding changes (due to resetting to default)</td>
+  </tr>
+  <tr>
+    <td valign="top"><code>CTRL+ALT+SHIFT+R</code></td>
+    <td valign="top">Reset all mod settings to default</td>
+    <td valign="top"><ul>
+      <li>Resets all mod settings to default</li>
+      <li>Reset key bindings will only take effect in the next game session if saved</li>
+    </ul></td>
+  </tr>
 </table>
+
+#### Unit types
+
+For the spawn infantry, vehicle and aircraft functionality, a 2-digit code is required.  The following table shows the valid values:
+
+|Code|Infantry         |Vehicles         |Aircraft            |
+|----|-----------------|-----------------|--------------------|
+|`01`|Minigunner       |Mammoth Tank     |Transport Helicopter|
+|`02`|Grenadier        |Medium Tank      |Attack Helicopter   |
+|`03`|Bazooka          |Light Tank       |Orca                |
+|`04`|Flamethrower     |Stealth Tank     |                    |
+|`05`|Chem-warrior     |Flame Tank       |                    |
+|`06`|Engineer         |Visceroid        |                    |
+|`07`|Commando         |APC              |                    |
+|`08`|Civilian (Joe)   |Rocket Launcher  |                    |
+|`09`|Civilian (Bill)  |Light Scout      |                    |
+|`10`|Civilian (Shelly)|Nod Buggy        |                    |
+|`11`|Civilian (Maria) |Harvester        |                    |
+|`12`|Civilian (Eydie) |Artillery        |                    |
+|`13`|Civilian (Dave)  |SSM Launcher     |                    |
+|`14`|Civilian (Phil)  |Mobile HQ        |                    |
+|`15`|Civilian (Dwight)|MCV              |                    |
+|`16`|Civilian (Erik)  |Recon Bike       |                    |
+|`17`|Nikoomba         |Triceratops      |                    |
+|`18`|Dr. Moebius      |Tyrannosaurus Rex|                    |
+|`19`|Agent Delphi     |Velociraptor     |                    |
+|`20`|Dr. Chan         |Stegosaurus      |                    |
 
 ### Registry overrides
 
