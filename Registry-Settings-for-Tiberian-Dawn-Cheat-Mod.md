@@ -95,19 +95,6 @@ If the key does not exist, the mod will create the key along with the default va
     <td valign="top"><code>REG_DWORD</code></td>
     <td valign="top">Range: <code>0</code> - <code>50000</code><br/><em>Default: <code>0</code></em></td>
   </tr>
-</table>
-
-### Beta-specific settings
-
-<table>
-  <thead>
-    <tr>
-      <th>Setting</th>
-      <th>Description</th>
-      <th>Type</th>
-      <th>Allowed values</th>
-    </tr>
-  </thead>
   <tr>
     <td valign="top"><code>KeyHelp</code></td>
     <td valign="top">Key binding for showing the help message</td>
@@ -227,7 +214,14 @@ If the key does not exist, the mod will create the key along with the default va
     <td valign="top">Key binding for capturing units and buildings</td>
     <td valign="top"><code>REG_BINARY</code></td>
     <td valign="top"><em>See below</em></td>
-  </tr></table>
+  </tr>
+  <tr>
+    <td valign="top"><code>KeyResetToDefault</code></td>
+    <td valign="top">Key binding for resetting mod settings to default</td>
+    <td valign="top"><code>REG_BINARY</code></td>
+    <td valign="top"><em>See below</em></td>
+  </tr>
+</table>
 
 ### Key binding settings
 
