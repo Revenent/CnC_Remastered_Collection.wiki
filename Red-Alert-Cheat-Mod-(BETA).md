@@ -22,31 +22,31 @@ For the spawn infantry, vehicle, aircraft and ship functionality, a 2-digit code
 Infantry entries with + are units that get replaced with map or mission specific units, such as Volkov.<br/>
 Vehicle entries with * are for maps and missions that have ants.
 
-|Code|Infantry         |Vehicles                         |Aircraft            |Ship       |
-|----|-----------------|---------------------------------|--------------------|-----------|
-|`01`|Minigunner       |Mammoth Tank                     |Transport Helicopter|Submarine  |
-|`02`|Grenadier        |Heavy Tank                       |Mig Attack Plane    |Destroyer  |
-|`03`|Bazooka          |Medium Tank                      |Yak Attack Plane    |Cruiser    |
-|`04`|Flamethrower     |Light Tank                       |Attack Helicopter   |Transport  |
-|`05`|Engineer         |APC                              |Hind                |Gun Boat   |
-|`06`|Tanya            |Mine Layer                       |                    |Missile Sub|
-|`07`|Spy              |Ranger                           |                    |Helicarrier|
-|`08`|Thief            |Harvester                        |                    |           |
-|`09`|Medic            |Artillery                        |                    |           |
-|`10`|General          |Radar Jammer                     |                    |           |
-|`11`|Dog              |Mobile Gap Generator             |                    |           |
-|`12`|Civilian (Joe)   |MCV                              |                    |           |
-|`13`|Civilian (Barry) |V2 Rocket                        |                    |           |
-|`14`|Civilian (Shelly)|Truck                            |                    |           |
-|`15`|Civilian (Maria) |Chrono Tank<br/>(Warrior Ant)*   |                    |           |
-|`16`|Civilian (Karen) |Tesla Tank<br/>(Fire Ant)*       |                    |           |
-|`17`|Civilian (Steve) |M.A.D. Tank<br/>(Scount Ant)*    |                    |           |
-|`18`|Civilian (Phil)  |Demo Truck<br/>(Chrono Tank)*    |                    |           |
-|`19`|Civilian (Dwight)|Phase Transport<br/>(Tesla Tank)*|                    |           |
-|`20`|Civilian (Eric)  |(M.A.D Tank)*                    |                    |           |
-|`21`|Scientist        |(Demo Truck)*                    |                    |           |
-|`22`|Prof. Einstein   |(Phase Transport)*               |                    |           |
-|`23`|Agent Delphi+    |                                 |                    |           |
-|`24`|Dr. Chan+        |                                 |                    |           |
-|`25`|Shock Trooper    |                                 |                    |           |
-|`26`|Mechanic         |                                 |                    |           |           
+|Code|Infantry         |Vehicles            |Aircraft            |Ship       |
+|----|-----------------|--------------------|--------------------|-----------|
+|`01`|Minigunner       |Mammoth Tank        |Transport Helicopter|Submarine  |
+|`02`|Grenadier        |Heavy Tank          |Mig Attack Plane    |Destroyer  |
+|`03`|Bazooka          |Medium Tank         |Yak Attack Plane    |Cruiser    |
+|`04`|Flamethrower     |Light Tank          |Attack Helicopter   |Transport  |
+|`05`|Engineer         |APC                 |Hind                |Gun Boat   |
+|`06`|Tanya            |Mine Layer          |                    |Missile Sub|
+|`07`|Spy              |Ranger              |                    |Helicarrier|
+|`08`|Thief            |Harvester           |                    |           |
+|`09`|Medic            |Artillery           |                    |           |
+|`10`|General          |Radar Jammer        |                    |           |
+|`11`|Dog              |Mobile Gap Generator|                    |           |
+|`12`|Civilian (Joe)   |MCV                 |                    |           |
+|`13`|Civilian (Barry) |V2 Rocket           |                    |           |
+|`14`|Civilian (Shelly)|Truck               |                    |           |
+|`15`|Civilian (Maria) |Chrono Tank         |                    |           |
+|`16`|Civilian (Karen) |Tesla Tank          |                    |           |
+|`17`|Civilian (Steve) |M.A.D. Tank         |                    |           |
+|`18`|Civilian (Phil)  |Demo Truck          |                    |           |
+|`19`|Civilian (Dwight)|Phase Transport     |                    |           |
+|`20`|Civilian (Eric)  |Warrior Ant*        |                    |           |
+|`21`|Scientist        |Fire Ant*           |                    |           |
+|`22`|Prof. Einstein   |Scout Ant*          |                    |           |
+|`23`|Agent Delphi+    |                    |                    |           |
+|`24`|Dr. Chan+        |                    |                    |           |
+|`25`|Shock Trooper    |                    |                    |           |
+|`26`|Mechanic         |                    |                    |           |           
