@@ -1,4 +1,4 @@
-Available on Steam: N/A
+Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=2266059423
 
 The beta version of the mod shares the same basic functionality as the [[release version|Red Alert Cheat Mod]] of the mod.
 
