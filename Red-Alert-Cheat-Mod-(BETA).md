@@ -8,6 +8,7 @@ The following are the additional features and known issues for the beta version.
 
 * All current functionality of [[Tiberian Dawn Cheat Mod|Tiberian Dawn Cheat Mod]].
     * Note that any setting with `Tiberium` in the name has been changed to `Resource`.
+* Unlock build options will unlock both tech trees as well as give the ability to use all superweapons (still requires the prerequisite buildings).
 * Ability to spawn sea vessels (`ALT+SHIFT+S` `<0-9>` `<0-9>`).
 * See below for updated codes for units.
 
