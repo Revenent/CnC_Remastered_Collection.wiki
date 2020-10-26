@@ -86,6 +86,8 @@ Available on Steam: https://steamcommunity.com/sharedfiles/filedetails/?id=22363
     <td valign="top"><ul>
       <li>Movement rate decreases or increases by 50% of the normal rate.</li>
       <li>Maximum change is 500% of normal, minimum is 50% of normal.</li>
+      <li>A10 is limited to 150%, as higher boosts can create targeting glitches which cause the A10 to be stuck on the map.</li>
+      <li>Similarly, Transports, Attack Helicopters and Orcas may display abnormal behaviour when boost is above 150%.</li>
       <li>Default value is 100% of normal.</li>
     </ul></td>
   </tr>
