@@ -14,7 +14,7 @@ The following are the additional features and known issues for the beta version.
 
 ### Known issues:
 
-* No known issues.
+* When movement boost is above 250%, infantry movement may become erratic.  Aircrafts have the same abnormal behaviour as the Tiberian Dawn aircrafts.  Vehicles and ships are not affected.
 
 #### Unit types
 
