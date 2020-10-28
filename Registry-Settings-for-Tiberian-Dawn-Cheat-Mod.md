@@ -237,11 +237,11 @@ Each key binding setting consists of a binary field of 20 bytes/values, which as
 
 For all toggle, increase or decrease type keys, the maximum number of keys is always 1 and is chorded and end key will always be 0.
 
-For spawn type keys, the maximum number of keys is 3, is chorded will be 1, and end key will always be 0.
+For spawn type keys, the maximum number of keys is 3, is chorded will be 1, and end key will be the same as the primary key.
 
 For other key types, the values will be dependent on the functionality provided.
 
-Do not modify any of the values other than primary key, or it may cause the mod to break.
+Do not modify any of the values other than primary key or end key, or it may cause the mod to break.
 
 To modify the key binding, change the first 4 bytes of the field as follows
 
