@@ -6,7 +6,7 @@ The following are the additional features and known issues for the beta version.
 
 ### Current beta features:
 
-* No additional functionality.
+* Unlock build options will now unlock options for both factions, as well as provide unlimited nuclear warheads when a Temple of Nod is built during missions.
 
 ### Known issues:
 
